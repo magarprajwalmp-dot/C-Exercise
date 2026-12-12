@@ -36,5 +36,6 @@ int main()
     {
         printf("%f\n",temp[i]);   
     }
+    free(temp);
     return 0;
 }
