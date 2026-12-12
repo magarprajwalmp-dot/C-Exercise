@@ -90,7 +90,7 @@ int main()
 
             if (binary(a, n, key))
             {
-                printf("Success! %d was found in the position %d list.\n", key,n);
+                printf("Success! %d was found in the list.\n", key);
             }
             else
             {
