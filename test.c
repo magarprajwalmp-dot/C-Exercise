@@ -1,6 +1,12 @@
 #include <stdio.h>
+int getnumber();
 int main()
 {
-    printf("Hello World\n");
-    return 0;
+    int result = getnumber();
+    printf("%d", result);
+}
+
+int getnumber()
+{
+    return 10;
 }
